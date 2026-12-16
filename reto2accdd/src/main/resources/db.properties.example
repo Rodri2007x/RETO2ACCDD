@@ -1,0 +1,4 @@
+# Plantilla JDBC: copia como db.properties y pon tus credenciales.
+db.url=jdbc:mysql://localhost:3306/tienda_relojes?sslMode=DISABLED&allowPublicKeyRetrieval=true
+db.user=TU_USUARIO
+db.password=TU_CONTRASENA
