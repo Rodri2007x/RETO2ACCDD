@@ -22,3 +22,12 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+# Maven build output
+target/
+
+# Credenciales reales de base de datos (NO subir al repositorio)
+**/db.properties
+
+# Permitir versionar el conector JDBC integrado en lib/
+!reto2accdd/lib/mysql-connector-j-26.10.0.jar
