@@ -81,15 +81,20 @@ En la siguiente captura se muestran las tablas utilizadas en el catálogo.
 La siguiente consulta combina los datos de los relojes con sus categorías.
 
 ![Resultado de la consulta JOIN](capturas/consulta_join.png)
+
 ## 5. Problemas encontrados
 
-Anotar en esta sección los problemas que aparezcan durante la ejecución y cómo se han solucionado.
+«No se han encontrado problemas durante la ejecución de la consulta».
 
-Si no se ha producido ningún problema, indicar: «No se han encontrado problemas durante la ejecución de la consulta».
+## 6. Pruebas Java
 
-## 6. Estado del trabajo
+La clase `Main` comprueba la conexión al iniciar y ofrece un menú para:
+- Listar todos los relojes.
+- Buscar un reloj por identificador.
+- Buscar por una parte del nombre.
+- Listar los relojes junto con su categoría mediante `JOIN`.
 
-Este documento recoge la selección de las tablas y la consulta SQL `JOIN` preparada para el catálogo de relojes. La conexión y las consultas desde Java mediante JDBC se documentarán cuando se implementen y prueben.
+Las búsquedas por ID y por nombre utilizan `PreparedStatement`. Se deben ejecutar estas opciones con la base de datos local disponible y completar las evidencias con capturas reales de los resultados. También se debe comprobar una búsqueda sin coincidencias y documentar el error de conexión al detener MySQL o usar temporalmente una configuración incorrecta, restaurando después la configuración correcta.
 
 ### Base de datos
 ![Archivo MySQL](reto2accdd/src/main/resources/tienda_relojes.sql)
