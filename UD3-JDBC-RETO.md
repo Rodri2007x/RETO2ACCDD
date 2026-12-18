@@ -80,7 +80,7 @@ En la siguiente captura se muestran las tablas utilizadas en el catálogo.
 ### Consulta JOIN
 La siguiente consulta combina los datos de los relojes con sus categorías.
 
-![Resultado de la consulta JOIN](capturas/consulta_join.png)
+![Resultado de la consulta JOIN](capturas/consulta_JOIN.png)
 
 ## 5. Problemas encontrados
 
