@@ -41,7 +41,7 @@ public class ConsultasReto {
         try (Connection conn = ConexionBD.getConexion();
              PreparedStatement ps = conn.prepareStatement(sql)) {
 
-            
+            ps.setInt(1, id);
 
             try (ResultSet rs = ps.executeQuery()) {
                 if (rs.next()) {
@@ -66,7 +66,7 @@ public class ConsultasReto {
         try (Connection conn = ConexionBD.getConexion();
              PreparedStatement ps = conn.prepareStatement(sql)) {
 
-            
+            ps.setString(1, "%" + texto + "%");
 
             try (ResultSet rs = ps.executeQuery()) {
                 boolean hayResultados = false;
